@@ -22,36 +22,17 @@ Ingredients API wiki.
 ### `GET /v2/teachers/`
 **Authorization**
 ```ts
-Bearer <JWT AccessToken>
 ```
 **Request options**
 ```ts
-{  
-  query: {
-    page?: number,
-    pageSize?: number,
-    search?: string,
-    sort?: string,
-    order?: 'asc' | 'desc',
-  }
+{
 }
 ```
 **Response body**
 ```ts
 {
-  teachers:{
-  id: string,
-  firstName: string,
-  middleName: string,
-  lastName: string,
-  description: string,
-  avatar: string,
-  }[]
 }
 ```
 **Expected exceptions**
 ```ts
-400 InvalidQueryException: 'page must be a number'
-400 InvalidQueryException: 'pageSize must be a number'
-400 InvalidQueryException: 'wrong value for order'
 ```
