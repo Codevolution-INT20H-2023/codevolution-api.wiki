@@ -146,6 +146,7 @@ Bearer <JWT AccessToken>
   query: {
     search?: string,
     measures?: boolean,
+    category?: boolean,
   },
 }
 ```
@@ -156,6 +157,11 @@ Bearer <JWT AccessToken>
     id: string,
     name: string,
     standard: string (Measure),
+    categoryId?: string // if category == true
+    category: { // if category == true
+      id: string,
+      name: string,
+    },
     measures?: {
       measure: string (Measure),
       toStandard: number,
