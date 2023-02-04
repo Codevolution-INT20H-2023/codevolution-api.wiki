@@ -158,7 +158,7 @@ Bearer <JWT AccessToken>
     name: string,
     standard: string (Measure),
     categoryId?: string, // if category == false
-    category: { // if category == true
+    category?: { // if category == true
       id: string,
       name: string,
     },
@@ -172,6 +172,7 @@ Bearer <JWT AccessToken>
 **Expected exceptions**
 ```ts
 400 BadRequest: 'The measures value is not a boolean';
+400 BadRequest: 'The category value is not a boolean';
 ```
 
 ### `GET /ingredients/:ingredientId`
@@ -185,7 +186,8 @@ Bearer <JWT AccessToken>
     ingredientId: string,
   },
   query: {
-    measures: boolean,
+    measures?: boolean,
+    category?: boolean,
   }
 }
 ```
@@ -195,6 +197,11 @@ Bearer <JWT AccessToken>
   id: string,
   name: string,
   standard: string (Measure),
+  categoryId?: string, // if category == false
+  category?: { // if category == true
+    id: string,
+    name: string,
+  },
   measures?: {
     measure: string (Measure),
     toStandard: number,
@@ -203,4 +210,6 @@ Bearer <JWT AccessToken>
 ```
 **Expected exceptions**
 ```ts
+400 BadRequest: 'The measures value is not a boolean';
+400 BadRequest: 'The category value is not a boolean';
 ```
