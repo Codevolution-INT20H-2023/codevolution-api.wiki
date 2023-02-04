@@ -167,3 +167,34 @@ Bearer <JWT AccessToken>
 ```ts
 400 BadRequest: 'The measures value is not a boolean';
 ```
+
+### `GET /ingredients/:ingredientId`
+**Authorization**
+```ts
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+  },
+  query: {
+    measures: boolean,
+  }
+}
+```
+**Response body**
+```ts
+{
+  id: string,
+  name: string,
+  standard: string (Measure),
+  measures?: {
+    measure: string (Measure),
+    toStandard: number,
+  }[],
+}
+```
+**Expected exceptions**
+```ts
+```
