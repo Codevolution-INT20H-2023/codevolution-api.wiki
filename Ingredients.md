@@ -74,10 +74,10 @@ Bearer <JWT AccessToken>
 ```ts
 400 BadRequest: The minimum length of name is 2,
 400 BadRequest: The maximum length of name is 30,
-400 BadRequest: The name doesn't consist of ukrainian letters, apostrophe or dash
-400 BadRequest: The name is empty
-400 BadRequest: The measure is not an enum
-400 BadRequest: The measure is empty
-400 BadRequest: The categoryId is not an UUIDv4
-400 BadRequest: The categoryId is empty
+400 BadRequest: The name doesn't consist of ukrainian letters, apostrophe or dash,
+400 BadRequest: The name is empty,
+400 BadRequest: The measure is not an enum,
+400 BadRequest: The measure is empty,
+400 BadRequest: The categoryId is not an UUIDv4,
+400 BadRequest: The categoryId is empty,
 ```
