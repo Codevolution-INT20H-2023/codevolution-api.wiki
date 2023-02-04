@@ -165,5 +165,5 @@ Bearer <JWT AccessToken>
 ```
 **Expected exceptions**
 ```ts
-400 BadRequest: 'The ingredient id is invalid';
+400 BadRequest: 'The measures value is not a boolean';
 ```
