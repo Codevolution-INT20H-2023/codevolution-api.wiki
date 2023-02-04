@@ -1,8 +1,8 @@
 Ingredients API wiki.
 
 - [x] Створити інгредієнт
-- [ ] Оновити інгредієнт
-- [ ] Видалити інгредієнт
+- [x] Оновити інгредієнт
+- [x] Видалити інгредієнт
 - [ ] Отримати інгридієнти
 - [ ] Отримати інгредієнт
 - [ ] Отримати категорії
@@ -92,7 +92,7 @@ Bearer <JWT AccessToken>
 **Request options**
 ```ts
 {
-  param: {
+  params: {
     ingredientId: string,
   },
   body: {
@@ -123,7 +123,7 @@ Bearer <JWT AccessToken>
 **Request options**
 ```ts
 {
-  param: {
+  params: {
     ingredientId: string,
   }
 }
