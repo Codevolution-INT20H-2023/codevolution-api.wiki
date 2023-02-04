@@ -159,8 +159,8 @@ Bearer <JWT AccessToken>
     measures?: {
       measure: string (Measure),
       toStandard: number,
-    },
-  },
+    }[],
+  }[],
 }
 ```
 **Expected exceptions**
