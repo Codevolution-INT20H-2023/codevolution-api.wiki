@@ -19,7 +19,7 @@ Ingredients API wiki.
 - [ ] Видалити міри інгредієнту
 
 # Endpoints
-### `GET /v2/teachers/`
+### ``
 **Authorization**
 ```ts
 ```
@@ -31,6 +31,43 @@ Ingredients API wiki.
 **Response body**
 ```ts
 {
+}
+```
+**Expected exceptions**
+```ts
+```
+
+### `POST /ingredients`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  body: {
+    name: string,
+    standart: string (Measure),
+    categoryId: string,
+    measures?: {
+      measure: string (Measure),
+      toStandard: number,
+    },
+  }
+}
+```
+**Response body**
+```ts
+{
+  id: string,
+  name: string,
+  standart: string (Measure),
+  categoryId: string,
+  measures?: {
+    ingredientId: string,
+    measure: string (Measure),
+    toStandard: number,
+  },
 }
 ```
 **Expected exceptions**
