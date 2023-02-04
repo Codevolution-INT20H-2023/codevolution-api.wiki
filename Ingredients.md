@@ -52,7 +52,7 @@ Bearer <JWT AccessToken>
     measures?: {
       measure: string (Measure),
       toStandard: number,
-    },
+    }[],
   }
 }
 ```
@@ -67,7 +67,7 @@ Bearer <JWT AccessToken>
     ingredientId: string,
     measure: string (Measure),
     toStandard: number,
-  },
+  }[],
 }
 ```
 **Expected exceptions**
