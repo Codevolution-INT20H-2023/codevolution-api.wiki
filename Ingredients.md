@@ -135,3 +135,35 @@ Bearer <JWT AccessToken>
 ```ts
 400 BadRequest: 'The ingredient id is invalid';
 ```
+
+### `GET /ingredients`
+**Authorization**
+```ts
+```
+**Request options**
+```ts
+{
+  query: {
+    search?: string,
+    measures?: boolean,
+  },
+}
+```
+**Response body**
+```ts
+{
+  ingredients: {
+    id: string,
+    name: string,
+    standard: string (Measure),
+    measures?: {
+      measure: string (Measure),
+      toStandard: number,
+    },
+  },
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid';
+```
