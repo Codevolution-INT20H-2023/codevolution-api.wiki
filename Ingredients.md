@@ -80,4 +80,6 @@ Bearer <JWT AccessToken>
 400 BadRequest: The measure is empty;
 400 BadRequest: The categoryId is not an UUIDv4;
 400 BadRequest: The categoryId is empty;
+400 BadRequest: The toStandard is not a number;
+400 BadRequest: The toStandard is empty;
 ```
