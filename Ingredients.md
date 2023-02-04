@@ -157,12 +157,12 @@ Bearer <JWT AccessToken>
     id: string,
     name: string,
     standard: string (Measure),
-    categoryId?: string, // if category == true
+    categoryId?: string, // if category == false
     category: { // if category == true
       id: string,
       name: string,
     },
-    measures?: {
+    measures?: { // if measures == true
       measure: string (Measure),
       toStandard: number,
     }[],
