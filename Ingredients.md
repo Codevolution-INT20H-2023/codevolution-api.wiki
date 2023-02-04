@@ -72,16 +72,16 @@ Bearer <JWT AccessToken>
 ```
 **Expected exceptions**
 ```ts
-400 BadRequest: The minimum length of name is 2;
-400 BadRequest: The maximum length of name is 30;
-400 BadRequest: The name doesn't consist of ukrainian letters, apostrophe or dash;
-400 BadRequest: The name is empty;
-400 BadRequest: The standard is not an enum;
-400 BadRequest: The standard is empty;
-400 BadRequest: The categoryId is not an UUIDv4;
-400 BadRequest: The categoryId is empty;
-400 BadRequest: The toStandard is not a number;
-400 BadRequest: The toStandard is empty;
+400 BadRequest: 'The minimum length of name is 2';
+400 BadRequest: 'The maximum length of name is 30';
+400 BadRequest: 'The name doesn\'t consist of ukrainian letters, apostrophe or dash';
+400 BadRequest: 'The name is empty';
+400 BadRequest: 'The standard is not an enum';
+400 BadRequest: 'The standard is empty';
+400 BadRequest: 'The categoryId is not an UUIDv4';
+400 BadRequest: 'The categoryId is empty';
+400 BadRequest: 'The toStandard is not a number';
+400 BadRequest: 'The toStandard is empty';
 ```
 
 ### `PATCH /ingredients/:ingredientId`
@@ -110,7 +110,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The ingredient id in invalid';
 400 BadRequest: 'The minimum length of name is 2';
 400 BadRequest: 'The maximum length of name is 30';
-400 BadRequest: 'The name doesn't consist of ukrainian letters, apostrophe or dash';
+400 BadRequest: 'The name doesn\'t consist of ukrainian letters, apostrophe or dash';
 400 BadRequest: 'The standard is not an enum';
 400 BadRequest: 'The categoryId is not an UUIDv4';
 ```
