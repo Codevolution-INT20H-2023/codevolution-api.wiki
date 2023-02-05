@@ -47,7 +47,7 @@ Bearer <JWT AccessToken>
 {
   body: {
     name: string,
-    standart: string (Measure),
+    standard: string (Measure),
     categoryId: string,
     measures?: {
       measure: string (Measure),
@@ -61,10 +61,9 @@ Bearer <JWT AccessToken>
 {
   id: string,
   name: string,
-  standart: string (Measure),
+  standard: string (Measure),
   categoryId: string,
   measures?: {
-    ingredientId: string,
     measure: string (Measure),
     toStandard: number,
   }[],
