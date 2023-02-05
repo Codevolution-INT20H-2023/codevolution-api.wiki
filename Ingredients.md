@@ -427,7 +427,7 @@ Bearer <JWT AccessToken>
     measures: {
       measure: string (Measure),
       toStandard: number,
-    }
+    }[],
   }
 }
 ```
@@ -439,6 +439,66 @@ Bearer <JWT AccessToken>
     toStandard: number,
   }[],
 }
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+400 BadRequest: 'The measure is not an enum'
+400 BadRequest: 'The measure is empty'
+400 BadRequest: 'The toStandard is not a number'
+400 BadRequest: 'The toStandard is empty'
+```
+
+### `PATCH /ingredients/:ingredientId/measures/:measure`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+    measure: string (Measure),
+  },
+  body: {
+    toStandard: number,
+  },
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+400 BadRequest: 'The measure is not an enum'
+400 BadRequest: 'The measure is empty'
+400 BadRequest: 'The toStandard is not a number'
+400 BadRequest: 'The toStandard is empty'
+```
+
+### `PATCH /ingredients/:ingredientId/measures`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+  },
+  body: {
+    measures: {
+      measure: string (Measure),
+      toStandard: number,
+    }[],
+  }
+}
+```
+**Response body**
+```ts
 ```
 **Expected exceptions**
 ```ts
