@@ -18,25 +18,6 @@ Ingredients API wiki.
 - ✅ Видалити міру інгредієнту
 - ✅ Видалити міри інгредієнту
 
-# Endpoints
-### ``
-**Authorization**
-```ts
-```
-**Request options**
-```ts
-{
-}
-```
-**Response body**
-```ts
-{
-}
-```
-**Expected exceptions**
-```ts
-```
-
 ### `POST /ingredients`
 **Authorization**
 ```ts
