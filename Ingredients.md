@@ -64,6 +64,8 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The categoryId is empty';
 400 BadRequest: 'The toStandard is not a number';
 400 BadRequest: 'The toStandard is empty';
+400 BadRequest: 'The measure is not an enum';
+400 BadRequest: 'The measure is empty';
 ```
 
 ### `PATCH /ingredients/:ingredientId`
