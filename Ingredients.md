@@ -209,6 +209,7 @@ Bearer <JWT AccessToken>
 ```
 **Expected exceptions**
 ```ts
+400 BadRequest: 'The ingredient id in invalid';
 400 BadRequest: 'The measures value is not a boolean';
 400 BadRequest: 'The category value is not a boolean';
 ```
@@ -385,6 +386,43 @@ Bearer <JWT AccessToken>
 {
   measure: string (Measure),
   toStandard: number,
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+400 BadRequest: 'The measure is not an enum'
+400 BadRequest: 'The measure is empty'
+400 BadRequest: 'The toStandard is not a number'
+400 BadRequest: 'The toStandard is empty'
+```
+
+### `PUT /ingredients/:ingredientId/measures`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+  },
+  body: {
+    measures: {
+      measure: string (Measure),
+      toStandard: number,
+    }
+  }
+}
+```
+**Response body**
+```ts
+{
+  measures: {
+    measure: string (Measure),
+    toStandard: number,
+  }[],
 }
 ```
 **Expected exceptions**
