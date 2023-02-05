@@ -7,7 +7,7 @@ Ingredients API wiki.
 - [x] Отримати інгредієнт
 - [x] Отримати категорії
 - [x] Створити категорію інгредієнту
-- [ ] Оновити категорію інгредієнту
+- [x] Оновити категорію інгредієнту
 - [ ] Видалити категорію інгредієнту
 - [ ] Отримати міри інгредієнту
 - [ ] Отримати міру інгредієнту
@@ -285,10 +285,6 @@ Bearer <JWT AccessToken>
 ```
 **Response body**
 ```ts
-{
-  id: string,
-  name: string,
-}
 ```
 **Expected exceptions**
 ```ts
@@ -296,4 +292,24 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The maximum length of name is 30';
 400 BadRequest: 'The name doesn\'t consist of ukrainian letters, apostrophe or dash';
 400 BadRequest: 'The name is empty';
+```
+
+### `DELETE /ingredientCategories/:ingredientCategoryId`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientCategoryId: string,
+  }
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
 ```
