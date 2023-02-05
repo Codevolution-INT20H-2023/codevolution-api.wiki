@@ -9,9 +9,9 @@ Ingredients API wiki.
 - ✅ Створити категорію інгредієнту
 - ✅ Оновити категорію інгредієнту
 - ✅ Видалити категорію інгредієнту
-- ❌ Отримати міри інгредієнту
-- ❌ Отримати міру інгредієнту
-- ❌ Створити міру інгредієнту
+- ✅ Отримати міри інгредієнту
+- ✅ Отримати міру інгредієнту
+- ✅ Створити міру інгредієнту
 - ❌ Створити міри інгредієнту
 - ❌ Оновити міру інгредієнту
 - ❌ Оновити міри інгредієнту
@@ -316,7 +316,6 @@ Bearer <JWT AccessToken>
 ### `GET /ingredients/:ingredientId/measures`
 **Authorization**
 ```ts
-Bearer <JWT AccessToken>
 ```
 **Request options**
 ```ts
@@ -338,4 +337,61 @@ Bearer <JWT AccessToken>
 **Expected exceptions**
 ```ts
 400 BadRequest: 'The ingredient id is invalid'
+```
+
+### `GET /ingredients/:ingredientId/measures/:measure`
+**Authorization**
+```ts
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+    measure: string (Measure),
+  }
+}
+```
+**Response body**
+```ts
+{
+  toStandard: number,
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+```
+
+### `POST /ingredients/:ingredientId/measures`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+  },
+  body: {
+    measure: string (Measure),
+    toStandard: number,
+  }
+}
+```
+**Response body**
+```ts
+{
+  measure: string (Measure),
+  toStandard: number,
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+400 BadRequest: 'The measure is not an enum'
+400 BadRequest: 'The measure is empty'
+400 BadRequest: 'The toStandard is not a number'
+400 BadRequest: 'The toStandard is empty'
 ```
