@@ -375,3 +375,198 @@ Bearer <JWT AccessToken>
 ```ts
 400 BadRequest: 'The recipe\'s category id is invalid';
 ```
+
+### `POST /recipes/:recipeId/products`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    recipeId: string;
+  };
+  body: {
+    ingredientId: string;
+    amount: number;
+    measure: string (Measure);
+  };
+}
+```
+**Response body**
+```ts
+{
+  ingredient: {
+    id: string;
+    name: string;
+    category: {
+      id: string;
+      name: string;
+    };
+  };
+  amount: number;
+  measure: string (Measure);
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The recipe\'s category id is invalid';
+400 BadRequest: 'The ingredientId is not an UUIDv4';
+400 BadRequest: 'The ingredientId is empty';
+400 BadRequest: 'The amount is not a number';
+400 BadRequest: 'The amount is empty';
+400 BadRequest: 'The measure is not an enum';
+400 BadRequest: 'The measure is empty';
+```
+
+### `PATCH /recipes/:recipeId/products/:ingredientId`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    recipeId: string;
+    ingredientId: string;
+  };
+  body: {
+    amount?: number;
+    measure?: string (Measure);
+  };
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The recipe\'s category id is invalid';
+400 BadRequest: 'The ingredient id is invalid';
+400 BadRequest: 'The amount is not a number';
+400 BadRequest: 'The measure is not an enum';
+```
+
+### `DELETE /recipes/:recipeId/products/:ingredientId`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    recipeId: string;
+    ingredientId: string;
+  };
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The recipe\'s category id is invalid';
+400 BadRequest: 'The ingredient id is invalid';
+```
+
+### `PUT /recipes/:recipeId/products`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    recipeId: string;
+  };
+  body: {
+    products: {
+      ingredientId: string;
+      amount: number;
+      measure: string (Measure);
+    }[];
+  };
+}
+```
+**Response body**
+```ts
+{
+  products: {
+    ingredient: {
+      id: string;
+      name: string;
+      category: {
+        id: string;
+        name: string;
+      };
+    };
+    amount: number;
+    measure: string(Measure);
+  }[];
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The recipe\'s category id is invalid';
+400 BadRequest: 'The ingredientId is not an UUIDv4';
+400 BadRequest: 'The ingredientId is empty';
+400 BadRequest: 'The amount is not a number';
+400 BadRequest: 'The amount is empty';
+400 BadRequest: 'The measure is not an enum';
+400 BadRequest: 'The measure is empty';
+```
+
+### `PATCH /recipes/:recipeId/products`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  body: {
+    products: {
+      ingredientId: string;
+      amount?: number;
+      measure?: string (Measure);
+    }[];
+  };
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The recipe\'s category id is invalid';
+400 BadRequest: 'The ingredientId is not an UUIDv4';
+400 BadRequest: 'The ingredientId is empty';
+400 BadRequest: 'The amount is not a number';
+400 BadRequest: 'The measure is not an enum';
+```
+
+### `DELETE /recipes/:recipeId/products`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  body: {
+    ingredients: string;[];
+  };
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredientId is not an UUIDv4';
+400 BadRequest: 'The ingredients array is empty';
+```
