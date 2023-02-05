@@ -13,8 +13,8 @@ Ingredients API wiki.
 - ✅ Отримати міру інгредієнту
 - ✅ Створити міру інгредієнту
 - ✅ Створити міри інгредієнту
-- ❌ Оновити міру інгредієнту
-- ❌ Оновити міри інгредієнту
+- ✅ Оновити міру інгредієнту
+- ✅ Оновити міри інгредієнту
 - ❌ Видалити міру інгредієнту
 - ❌ Видалити міри інгредієнту
 
@@ -507,4 +507,51 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The measure is empty'
 400 BadRequest: 'The toStandard is not a number'
 400 BadRequest: 'The toStandard is empty'
+```
+
+### `DELETE /ingredients/:ingredientId/measures/:measure`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+    measure: string (Measure),
+  },
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+```
+
+### `DELETE /ingredients/:ingredientId/measures`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+  },
+  body: {
+    measures: string[] (Measure[]),
+  }
+}
+```
+**Response body**
+```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+400 BadRequest: 'The measure is not an enum'
 ```
