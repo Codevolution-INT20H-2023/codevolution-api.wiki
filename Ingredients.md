@@ -4,9 +4,9 @@ Ingredients API wiki.
 - [x] Оновити інгредієнт
 - [x] Видалити інгредієнт
 - [x] Отримати інгридієнти
-- [ ] Отримати інгредієнт
-- [ ] Отримати категорії
-- [ ] Створити категорію інгредієнту
+- [x] Отримати інгредієнт
+- [x] Отримати категорії
+- [x] Створити категорію інгредієнту
 - [ ] Оновити категорію інгредієнту
 - [ ] Видалити категорію інгредієнту
 - [ ] Отримати міри інгредієнту
@@ -212,4 +212,88 @@ Bearer <JWT AccessToken>
 ```ts
 400 BadRequest: 'The measures value is not a boolean';
 400 BadRequest: 'The category value is not a boolean';
+```
+
+### `GET /ingredientCategories`
+**Authorization**
+```ts
+```
+**Request options**
+```ts
+{
+  query: {
+    search?: string,
+  }
+}
+```
+**Response body**
+```ts
+{
+  categories: {
+    id: string,
+    name: string,
+  }[],
+}
+```
+**Expected exceptions**
+```ts
+```
+
+### `POST /ingredientCategories`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  body: {
+    name: string,
+  }
+}
+```
+**Response body**
+```ts
+{
+  id: string,
+  name: string,
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The minimum length of name is 2';
+400 BadRequest: 'The maximum length of name is 30';
+400 BadRequest: 'The name doesn\'t consist of ukrainian letters, apostrophe or dash';
+400 BadRequest: 'The name is empty';
+```
+
+### `PATCH /ingredientCategories/:ingredientCategoryId`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientCategoryId: string,
+  },
+  body: {
+    name: string,
+  }
+}
+```
+**Response body**
+```ts
+{
+  id: string,
+  name: string,
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The minimum length of name is 2';
+400 BadRequest: 'The maximum length of name is 30';
+400 BadRequest: 'The name doesn\'t consist of ukrainian letters, apostrophe or dash';
+400 BadRequest: 'The name is empty';
 ```
