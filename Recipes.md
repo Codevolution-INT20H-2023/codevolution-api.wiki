@@ -17,8 +17,8 @@ Recipes API wiki.
 - ✅ Додати продукти до рецепту
 - ✅ Оновити продукти рецепту
 - ✅ Видалити продукти з рецепту
-- ❌ Отримати продукт рецепту
-- ❌ Отримати продукти рецепту
+- ✅ Отримати продукт рецепту
+- ✅ Отримати продукти рецепту
 
 # Endpoints
 ### `POST /recipes`
@@ -564,6 +564,75 @@ Bearer <JWT AccessToken>
 ```
 **Response body**
 ```ts
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredientId is not an UUIDv4';
+400 BadRequest: 'The ingredients array is empty';
+```
+
+### `GET /recipes/:recipeId/products`
+**Authorization**
+```
+```
+**Request options**
+```ts
+{
+  params: {
+    recipeId: string;
+  };
+}
+```
+**Response body**
+```ts
+{
+  products: {
+    ingredient: {
+      id: string;
+      name: string;
+      category: {
+        id: string;
+        name: string;
+      };
+    };
+    amount: number;
+    measure: string(Measure);
+  }
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredientId is not an UUIDv4';
+400 BadRequest: 'The ingredients array is empty';
+```
+
+### `GET /recipes/:recipeId/products/:ingredientId`
+**Authorization**
+```
+```
+**Request options**
+```ts
+{
+  params: {
+    recipeId: string;
+    ingredientId: string;
+  };
+}
+```
+**Response body**
+```ts
+{
+  ingredient: {
+    id: string;
+    name: string;
+    category: {
+      id: string;
+      name: string;
+    };
+  };
+  amount: number;
+  measure: string(Measure);
+}
 ```
 **Expected exceptions**
 ```ts
