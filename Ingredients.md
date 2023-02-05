@@ -312,3 +312,30 @@ Bearer <JWT AccessToken>
 **Expected exceptions**
 ```ts
 ```
+
+### `GET /ingredients/:ingredientId/measures`
+**Authorization**
+```ts
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+{
+  params: {
+    ingredientId: string,
+  }
+}
+```
+**Response body**
+```ts
+{
+  measures: {
+    measure: string (Measure),
+    toStandard: number,
+  }
+}
+```
+**Expected exceptions**
+```ts
+400 BadRequest: 'The ingredient id is invalid'
+```
