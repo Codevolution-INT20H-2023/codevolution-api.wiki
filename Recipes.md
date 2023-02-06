@@ -602,8 +602,6 @@ Bearer <JWT AccessToken>
 ```
 **Expected exceptions**
 ```ts
-400 BadRequest: 'The ingredientId is not an UUIDv4';
-400 BadRequest: 'The ingredients array is empty';
 ```
 
 ### `GET /recipes/:recipeId/products/:ingredientId`
@@ -636,6 +634,5 @@ Bearer <JWT AccessToken>
 ```
 **Expected exceptions**
 ```ts
-400 BadRequest: 'The ingredientId is not an UUIDv4';
-400 BadRequest: 'The ingredients array is empty';
+400 BadRequest: 'The ingredient id is invalid';
 ```
