@@ -189,7 +189,6 @@ Bearer <JWT AccessToken>
   },
   query: {
     measures?: boolean,
-    category?: boolean,
   }
 }
 ```
@@ -199,8 +198,7 @@ Bearer <JWT AccessToken>
   id: string,
   name: string,
   standard: string (Measure),
-  categoryId?: string, // if category == false
-  category?: { // if category == true
+  category: { 
     id: string,
     name: string,
   },
