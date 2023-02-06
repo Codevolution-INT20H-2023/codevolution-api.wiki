@@ -83,6 +83,10 @@ Bearer <JWT AccessToken>
     name?: string,
     standard?: string (Measure),
     categoryId?: string,
+    measures?: {
+      measure: string (Measure),
+      toStandard: number,
+    }[],
   }
 }
 ```
