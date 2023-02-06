@@ -12,7 +12,7 @@ Users API wiki.
 
 # Endpoints
 
-### `POST /users/:userId/products`
+### `POST /users/products`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -52,7 +52,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The amount is empty';
 ```
 
-### `PATCH /users/:userId/products/:ingredientId`
+### `PATCH /users/products/:ingredientId`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -80,7 +80,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The amount is empty';
 ```
 
-### `DELETE /users/:userId/products/:ingredientId`
+### `DELETE /users/products/:ingredientId`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -103,7 +103,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The ingredient id is invalid';
 ```
 
-### `PUT /users/:userId/products`
+### `PUT /users/products`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -147,7 +147,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The amount is empty';
 ```
 
-### `PATCH /users/:userId/products`
+### `PATCH /users/products`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -175,7 +175,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The amount is empty';
 ```
 
-### `DELETE /users/:userId/products`
+### `DELETE /users/products`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -198,7 +198,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The ingredients array is empty';
 ```
 
-### `GET /users/:userId/products`
+### `GET /users/products`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -233,7 +233,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'You do not have right to access this user';
 ```
 
-### `GET /users/:userId/products/:ingredientId`
+### `GET /users/products/:ingredientId`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -267,7 +267,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The ingredient id is invalid';
 ```
 
-### `GET /users/:userId/availableRecipes`
+### `GET /users/availableRecipes`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
