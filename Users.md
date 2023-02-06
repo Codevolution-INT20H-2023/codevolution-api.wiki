@@ -8,6 +8,7 @@ Users API wiki.
 - ✅ Видалити продукти у юзера
 - ✅ Отримати продукти юзера
 - ✅ Отримати продукт юзера
+- ✅ Отримати доступні юзеру рецепти
 
 # Endpoints
 
@@ -264,4 +265,29 @@ Bearer <JWT AccessToken>
 ```ts
 400 BadRequest: 'You do not have right to access this user';
 400 BadRequest: 'The ingredient id is invalid';
+```
+
+### `GET /users/:userId/availableRecipes`
+**Authorization**
+```
+Bearer <JWT AccessToken>
+```
+**Request options**
+```ts
+```
+**Response body**
+```ts
+{
+  id: string;
+  name: string;
+  category: {
+    id: string;
+    name: string;
+  };
+  difficulty: number;
+  description: string;
+}
+```
+**Expected exceptions**
+```ts
 ```
