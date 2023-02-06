@@ -3,7 +3,7 @@ Ingredients API wiki.
 - ✅ Створити інгредієнт
 - ✅ Оновити інгредієнт
 - ✅ Видалити інгредієнт
-- ✅ Отримати інгридієнти
+- ✅ Отримати інгредієнти
 - ✅ Отримати інгредієнт
 
 ***
@@ -44,7 +44,10 @@ Bearer <JWT AccessToken>
   id: string,
   name: string,
   standard: string (Measure),
-  categoryId: string,
+  category: {
+    id: string,
+    name: string,
+  },
   measures?: {
     measure: string (Measure),
     toStandard: number,
