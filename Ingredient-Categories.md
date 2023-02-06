@@ -1,0 +1,1 @@
+Ingredient Categories API wiki.
