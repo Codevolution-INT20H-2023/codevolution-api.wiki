@@ -101,6 +101,11 @@ Bearer <JWT AccessToken>
     description: string;
     difficulty: number;
     categoryId: string;
+    products?: {
+      ingredientId: string;
+      measure: string (Measure);
+      amount: number;
+    }[]
   };
 }
 ```
