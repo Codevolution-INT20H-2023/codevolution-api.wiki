@@ -32,11 +32,12 @@ Bearer <JWT AccessToken>
   ingredient: {
     id: string;
     name: string;
+    standard: string (Measure);
     category: {
       id: string;
       name: string;
-    };
-  };
+    }
+  }
   amount: number;
 }
 ```
@@ -59,10 +60,10 @@ Bearer <JWT AccessToken>
 {
   params: {
     ingredientId: string;
-  };
+  }
   body: {
     amount: number;
-  };
+  }
 }
 ```
 **Response body**
@@ -86,7 +87,7 @@ Bearer <JWT AccessToken>
 {
   params: {
     ingredientId: string;
-  };
+  }
 }
 ```
 **Response body**
@@ -110,8 +111,8 @@ Bearer <JWT AccessToken>
     products: {
       ingredientId: string;
       amount: number;
-    }[];
-  };
+    }[]
+  }
 }
 ```
 **Response body**
@@ -151,8 +152,8 @@ Bearer <JWT AccessToken>
     products: {
       ingredientId: string;
       amount: number;
-    }[];
-  };
+    }[]
+  }
 }
 ```
 **Response body**
