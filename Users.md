@@ -266,14 +266,16 @@ Bearer <JWT AccessToken>
 **Response body**
 ```ts
 {
-  id: string;
-  name: string;
-  category: {
+  availableRecipes: {
     id: string;
     name: string;
-  }
-  difficulty: number;
-  description: string;
+    category: {
+      id: string;
+      name: string;
+    }
+    difficulty: number;
+    description: string;
+  }[]
 }
 ```
 **Expected exceptions**
