@@ -213,7 +213,7 @@ Bearer <JWT AccessToken>
       } 
     }
     amount: number;
-  }
+  }[]
 }
 ```
 **Expected exceptions**
