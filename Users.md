@@ -20,9 +20,6 @@ Bearer <JWT AccessToken>
 **Request options**
 ```ts
 {
-  params: {
-    userId: string;
-  };
   body: {
     ingredientId: string;
     amount: number;
@@ -61,7 +58,6 @@ Bearer <JWT AccessToken>
 ```ts
 {
   params: {
-    userId: string;
     ingredientId: string;
   };
   body: {
@@ -89,7 +85,6 @@ Bearer <JWT AccessToken>
 ```ts
 {
   params: {
-    userId: string;
     ingredientId: string;
   };
 }
@@ -111,9 +106,6 @@ Bearer <JWT AccessToken>
 **Request options**
 ```ts
 {
-  params: {
-    userId: string;
-  };
   body: {
     products: {
       ingredientId: string;
@@ -205,11 +197,6 @@ Bearer <JWT AccessToken>
 ```
 **Request options**
 ```ts
-{
-  params: {
-    userId: string;
-  };
-}
 ```
 **Response body**
 ```ts
@@ -242,7 +229,6 @@ Bearer <JWT AccessToken>
 ```ts
 {
   params: {
-    userId: string;
     ingredientId: string;
   };
 }
