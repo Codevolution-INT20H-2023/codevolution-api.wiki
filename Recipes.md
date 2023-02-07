@@ -192,7 +192,7 @@ Bearer <JWT AccessToken>
 400 BadRequest: 'The products is not a boolean';
 ```
 
-### `GET /recipes/:recipeId`
+### `GET /recipes`
 **Authorization**
 ```
 Bearer <JWT AccessToken>
@@ -201,9 +201,6 @@ Bearer <JWT AccessToken>
 
 ```ts
 {
-  params: {
-    recipeId: string;
-  };
   query: {
     products: boolean;
   }
